@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Browser profiles and local data
+google_session/
+bot_profiles/
+
+# Logs, temporary files, backups, and generated project media
+logs/
+scratch/
+archive/
+projects/
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
