@@ -1,5 +1,7 @@
 customtkinter
 google-genai
+numpy
 pandas
+Pillow
 playwright
 watchdog
